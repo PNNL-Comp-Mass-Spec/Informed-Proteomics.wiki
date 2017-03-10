@@ -1,4 +1,5 @@
-MSPathFinder finds peptides in top-down LC-MS/MS datasets. Similar to database search engines for bottom-up, it takes a fasta file, a spectrum file, and a list of modifications as an input and reports proteoform spectrum matches (PsSMs) and their scores. These results are output in a tab-separated format and in a MzIdentML file.
+<!-- --- title: MSPathFinderT Usage -->
+MSPathFinderT finds peptides in top-down LC-MS/MS datasets. Similar to database search engines for bottom-up, it takes a fasta file, a spectrum file, and a list of modifications as an input and reports proteoform spectrum matches (PsSMs) and their scores. These results are output in a tab-separated format and in a MzIdentML file.
 
 ## Inputs
 1. An instrument file or previously created .pbf file
@@ -15,7 +16,7 @@ MSPathFinder finds peptides in top-down LC-MS/MS datasets. Similar to database s
 * A \*\_ms1ft.png image of features (if feature file not provided)
 * A \*.pbf file (if a .pbf file was not provided)
 
-## MSPathFinder Syntax ##
+## MSPathFinderT Syntax ##
 ```
 MSPathFinderT version 1.0.6232 (January 23, 2017)
 Usage: MSPathFinderT.exe

@@ -25,7 +25,6 @@ We have only fully tested PBFGen, ProMex and MSPathFinder on \*.mzML, \*.mzML.gz
 For best results, the file provided to PBFGen or other tools in the Informed-Proteomics suite should contain scan data with MS and MS/MS data, with centroided peaks (when not a vendor format).
 
 ## PBFGen Syntax
-
 ```
 PbfGen.exe -s [RawFilePath (*.raw or directory)] [-o OutputDir]
 ```
@@ -34,9 +33,21 @@ PbfGen.exe -s [RawFilePath (*.raw or directory)] [-o OutputDir]
   * Can also perform batch conversion of all \*.raw files in a directory
     * Support for directories containing multiple files of other supported formats is not implemented at this time.
 
-[-o OutputDir] (optional)
+\[-o OutputDir\] (optional)
 * If not specified, the converted file(s) will be written to the same directory as the input file.
 * If specified, the converted file(s) will be written to the directory at the provided path.
+
+### Examples
+These command will create MyDataset.pbf in the same directory as MyDataset.raw or MyDataset.mzML:
+```
+PbfGen.exe -s MyDataset.raw
+PbfGen.exe -s MyDataset.mzML
+```
+These command will create MyDataset.pbf in the directory C:\\WorkFolder:
+```
+PbfGen.exe -s MyDataset.raw -o C:\WorkFolder
+PbfGen.exe -s MyDataset.mzML -o C:\WorkFolder
+```
 
 ## System Requirements and Recommendations
 Minimum required:

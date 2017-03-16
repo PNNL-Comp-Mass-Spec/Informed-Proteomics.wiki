@@ -6,6 +6,12 @@ Welcome to the Informed-Proteomics wiki!
 [GitHub Releases](https://github.com/PNNL-Comp-Mass-Spec/Informed-Proteomics/releases)
 
 # Informed-Proteomics Tools
+Informed Proteomics is a rather large code-base. To help orient you to where basic features are located within the code, please use the following image
+
+
+
+
+
 ## PBFGen
 Converts spectrum files to the Informed-Proteomics PBF format
 * [[Usage|PBFGen Usage]]

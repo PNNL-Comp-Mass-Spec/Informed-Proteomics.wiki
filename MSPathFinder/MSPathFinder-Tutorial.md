@@ -1,0 +1,27 @@
+* Download the current Informed-Proteomics_Installer.exe from the releases page: [GitHub Releases](https://github.com/PNNL-Comp-Mass-Spec/Informed-Proteomics/releases)
+* Install Informed-Proteomics by running Informed-Proteomics_Installer.exe.
+* Download the tutorial files: [Tutorial_Files.zip](MSPathFinder/Tutorial_Files.zip)
+* Extract the tutorial files to your preferred location
+
+Zip file contents:
+* CPTAC_Intact_rep3_15Jan15_Bane_C2-14-08-02RZ_7000-7300.mzML.gz
+  * Scans 7000-7300 of a dataset
+* MSPathFinder_Mods.txt
+  * Search modifications
+* HomoSapiens_Uniprot_2015-04-22_tiny.fasta
+  * A small subset of a Homo sapiens fasta file (198 proteins)
+
+On a system running Windows 7 64-bit, with a Intel Core i7-3770 3.4GHz CPU and 32GB RAM, the MSPathFinderT portion of this tutorial took 43 minutes.
+
+## Open Informed-Proteomics command line
+* Start Menu->All Programs->Informed-Proteomics->Command Line
+* Change directory to the directory where the tutorial files were extracted
+
+## Run PBFGen
+`PBFGen.exe -s CPTAC_Intact_rep3_15Jan15_Bane_C2-14-08-02RZ_7000-7300.mzML.gz`
+
+## Run ProMex
+`ProMex.exe -i CPTAC_Intact_rep3_15Jan15_Bane_C2-14-08-02RZ_7000-7300.pbf -minCharge 2 -maxCharge 60 -minMass 2000 -maxMass 50000 -score n -csv n -maxThreads 0`
+
+## Run MSPathFinderT
+`MSPathFinderT.exe -s CPTAC_Intact_rep3_15Jan15_Bane_C2-14-08-02RZ_7000-7300.pbf -feature CPTAC_Intact_rep3_15Jan15_Bane_C2-14-08-02RZ_7000-7300.ms1ft -d HomoSapiens_Uniprot_2015-04-22_tiny.fasta -o .\  -t 10 -f 10 -m 1 -tda 1 -minLength 21 -maxLength 300 -minCharge 2 -maxCharge 30 -minFragCharge 1 -maxFragCharge 20 -minMass 3000 -maxMass 50000 -mod MSPathFinder_Mods.txt`

@@ -5,15 +5,20 @@ Welcome to the Informed-Proteomics wiki!
 ## Downloads
 [GitHub Releases](https://github.com/PNNL-Comp-Mass-Spec/Informed-Proteomics/releases)
 
+# Informed-Proteomics Tools
 ## PBFGen
+Converts spectrum files to the Informed-Proteomics PBF format
 * [[Usage|PBFGen Usage]]
 * [[PBF Format description|PBF Format Description]]
 
 ## Promex
+Performs MS1 Feature finding
 * [[Usage|ProMex Usage]]
 
 ## MSPathFinderT
+Performs database searches for top-down data
 * [[Usage|MSPathFinder Usage]]
+* [[Tutorial|MSPathFinder Tutorial]]
 
 ## Results viewer / GUI
 For viewing search results, you might want to consider [LCMS-Spectator](https://github.com/PNNL-Comp-Mass-Spec/LCMS-Spectator). It can also function as a GUI for running ProMex and MSPathFinder.

@@ -6,3 +6,4 @@
   * [[Usage|ProMex Usage]]
 * MSPathFinderT
   * [[Usage|MSPathFinder Usage]]
+  * [[Tutorial|MSPathFinder Tutorial]]

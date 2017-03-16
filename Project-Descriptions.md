@@ -28,18 +28,6 @@ Top-down proteomics specific data structures and algorithms
 ### InformedProteomics.Scoring
 Generating function approach for computing statistical significance of proteoform- or peptide-spectrum matches
 
-### InformedProteomics.BottomUp
-Bottom-up proteomics specific data structures and algorithms
-* Under development
-
-### InformedProteomics.DIA
-Data structures and algorithms to process bottom-up data-independent acquisition data
-* Under development
-
-###InformedProteomics.IMS
-Data structures and algorithms to process ion mobility spectrometry data 
-* Under development
-
 ### SAIS
 External library for induced sorting based suffix array construction algorithms
 * Ge Nong, Sen Zhang & Wai Hong Chan. Two Efficient Algorithms for Linear Time Suffix Array Construction. IEEE Trans. Comput. 60, 1471–1484 (2011)

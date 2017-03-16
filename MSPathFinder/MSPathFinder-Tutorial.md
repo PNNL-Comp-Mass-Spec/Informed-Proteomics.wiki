@@ -1,3 +1,5 @@
+To help ensure proper download and installation of the Informed Proteomics package, and also give users an initial test-drive using the tool, we have created this tutorial. This will run MSPathFinder on a simplified mzML file and output the result. Please follow these steps:
+
 * Download the current Informed-Proteomics_Installer.exe from the releases page: [GitHub Releases](https://github.com/PNNL-Comp-Mass-Spec/Informed-Proteomics/releases)
 * Install Informed-Proteomics by running Informed-Proteomics_Installer.exe.
 * Download the tutorial files: [Tutorial_Files.zip](MSPathFinder/Tutorial_Files.zip)

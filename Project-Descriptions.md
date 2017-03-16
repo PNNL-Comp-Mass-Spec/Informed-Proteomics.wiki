@@ -37,10 +37,6 @@ External library for induced sorting based suffix array construction algorithms
 Command line tool for database search algorithm for top-down proteomics 
 * Executable MSPathFinder for top-down proteomics data
 
-### MSPathFinder
-Command line tool for database search algorithm for bottom-up proteomics
-* Executable MSPathFinder for bottom-up proteomics data
-
 ### PbfGen
 Command line tool for generating PBF files from LC-MS data in Thermo RAW or MZML format
 

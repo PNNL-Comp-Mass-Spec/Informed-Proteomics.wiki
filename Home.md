@@ -8,6 +8,7 @@ Welcome to the Informed-Proteomics wiki!
 # Informed-Proteomics Tools
 Informed Proteomics is a rather large code-base. To help orient you to where basic features are located within the code, please use the following image
 
+[[/images/code_structure_diagram.png|alt="simple overview of code structure"]]
 
 
 

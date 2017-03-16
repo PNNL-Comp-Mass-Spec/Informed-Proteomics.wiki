@@ -1,6 +1,8 @@
 ## Description
 Informed-Proteomics is an open-source suite written in C# for top-down proteomics analysis. The software package is composed of multiple modules including data structures and algorithms for analysis of proteomics data, unit tests, and command-line tools for running LC-MS feature finding algorithm (ProMex), and a new database search algorithm (MSPathFinder). Source codes and compiled binary files are available on GitHub at [https://github.com/PNNL-Comp-Mass-Spec/Informed-Proteomics](https://github.com/PNNL-Comp-Mass-Spec/Informed-Proteomics). An interactive results viewer, named LcMsSpectator is also available at [https://github.com/PNNL-Comp-Mass-Spec/LCMS-Spectator](https://github.com/PNNL-Comp-Mass-Spec/LCMS-Spectator).
 
+[[/images/code_structure_diagram.png|alt="simple overview of code structure"]]
+
 ## Library Modules
 ### InformedProteomics.Backend
 Base elements for processing proteomics data

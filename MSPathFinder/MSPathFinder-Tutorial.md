@@ -20,7 +20,7 @@ Informed Proteomics does not have a graphical interface. The program is operated
 * Start Menu->All Programs->Informed-Proteomics->Command Line
   * This adds information to the command line so that you don't need to know the location of the MSPathFinderT program.
   [[/images/IP_StartMenu.png|alt="Informed-Proteomics command line shortcut"]]
-* Change directory to the directory where the tutorial files were extracted
+* Change directory to the directory where the tutorial files were extracted. This is done using 'cd' at the command prompt (see image). After changing to the correct directory, you should be able to verify this by listing the directory contents and seeing the files downloaded previously. This is done using 'dir'.
   [[/images/IP_cmd_cd.png|alt="Informed-Proteomics command line change directory"]]
 
 

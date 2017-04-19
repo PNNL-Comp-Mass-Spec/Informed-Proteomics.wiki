@@ -16,6 +16,7 @@ Zip file contents:
 To ensure reasonable runtime of the tutorial on a desktop computer, we have limited the MS/MS spectrum file and the protein sequence database. On a system running Windows 7 64-bit, with a Intel Core i7-3770 3.4GHz CPU and 32GB RAM, the MSPathFinderT portion of this tutorial took 43 minutes.
 
 ## Open Informed-Proteomics command line
+Informed Proteomics does not have a graphical interface. The program is operated using a set of commands through the Windows command line. To access this, do the following two steps (see image).
 * Start Menu->All Programs->Informed-Proteomics->Command Line
 * Change directory to the directory where the tutorial files were extracted
 

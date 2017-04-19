@@ -22,6 +22,7 @@ Informed Proteomics does not have a graphical interface. The program is operated
   [[/images/IP_StartMenu.png|alt="Informed-Proteomics command line shortcut"]]
 * Change directory to the directory where the tutorial files were extracted
   [[/images/IP_cmd_cd.png|alt="Informed-Proteomics command line change directory"]]
+* After navigating the the proper directory, you will have to run the commands shown below to run the three tools: PBFGen, ProMex and MSPathFinderT. Each program is run using the command line by typing in the correct parameters. For this tutorial, you should be able to type in exactly what you see below.
 
 ## Run PBFGen
 `PBFGen.exe -s CPTAC_Intact_rep3_15Jan15_Bane_C2-14-08-02RZ_7000-7300.mzML.gz`

@@ -13,7 +13,7 @@ Zip file contents:
 * HomoSapiens_Uniprot_2015-04-22_tiny.fasta
   * A small subset of a Homo sapiens fasta file (198 proteins)
 
-On a system running Windows 7 64-bit, with a Intel Core i7-3770 3.4GHz CPU and 32GB RAM, the MSPathFinderT portion of this tutorial took 43 minutes.
+To ensure reasonable runtime of the tutorial on a desktop computer, we have limited the MS/MS spectrum file and the protein sequence database. On a system running Windows 7 64-bit, with a Intel Core i7-3770 3.4GHz CPU and 32GB RAM, the MSPathFinderT portion of this tutorial took 43 minutes.
 
 ## Open Informed-Proteomics command line
 * Start Menu->All Programs->Informed-Proteomics->Command Line

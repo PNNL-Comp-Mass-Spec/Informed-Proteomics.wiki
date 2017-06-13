@@ -1,6 +1,6 @@
 To help ensure proper download and installation of the Informed Proteomics package, and also give users an initial test-drive using the tool, we have created this tutorial. This will run ProMex feature detection and also MSPathFinder database search on a simplified mzML file and output the result. Please follow these steps:
 
-* Download the current Informed-Proteomics_Installer.exe from the releases page: [GitHub Releases](https://github.com/PNNL-Comp-Mass-Spec/Informed-Proteomics/releases)
+* Download the current Informed-Proteomics_Installer.exe from the releases page: [GitHub Releases](https://github.com/PNNL-Comp-Mass-Spec/Informed-Proteomics/releases/latest)
 * Install Informed-Proteomics by running Informed-Proteomics_Installer.exe.
 * Download the tutorial files: [Tutorial_Files.zip](MSPathFinder/Tutorial_Files.zip)
 * Extract the tutorial files to your preferred location

@@ -138,7 +138,7 @@ Using a parameter file:
 ## System Requirements and Recommendations
 
 Minimum required:
-* .NET 4.7.2 installed
+* .NET 4.7.2
 
 Minimum recommended:
 * 2.4 GHz, quad-core CPU
